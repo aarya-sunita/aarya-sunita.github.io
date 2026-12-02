@@ -68,7 +68,7 @@
   object-fit: cover;
   border: 4px solid #fff;
 }
-	.profile-pic {
+.profile {
   position: absolute;
   top: 70px;
   right: 0;
@@ -76,9 +76,7 @@
   height: 190px;
   border-radius: 50%;
   object-fit: cover;
-
-  /* Soft glow + subtle drop shadow */
- box-shadow: 0 0 0 3px rgba(226, 232, 240, 0.5), 0 8px 20px rgba(0, 0, 0, 0.2); 
+  box-shadow: 0 0 0 3px rgba(226, 232, 240, 0.5), 0 8px 20px rgba(0, 0, 0, 0.2);
 }
     
     .profile {width: 190px; height: 190px; border-radius: 50%;object-fit: cover; border: 4px solid #fff; flex-shrink: 0 ;}
@@ -109,31 +107,15 @@
 
 
 @media (max-width: 768px) {
-   .profile {transform: none;}
-
-  .hero {
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
-    padding: 24px 0;
-	padding-top: 160px
-  }
-
- .hero::before {
-    top: 0;
-	 height: 140px
-    background-size: cover;
-    background-position: center top;
-  }
-
-.hero-inner { width: 90%; }
-
- .about {
+  .hero { padding: 160px 0 24px; }
+  .hero::before { height: 140px; }
+  .hero-inner { width: 90%; }
+  .about {
     margin-top: 12px;
     padding: 16px 20px;
     text-align: center;
   }
-.profile {
+  .profile {
     position: static;
     display: block;
     margin: 20px auto 0;
@@ -143,8 +125,6 @@
   .card { padding: 18px 16px; }
   .pub { flex-direction: column; align-items: center; gap: 12px; }
   .pub img { width: 100%; max-width: 260px; height: auto; }
-	
-
 }
 
   </style>
