@@ -8,30 +8,6 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 	
   <style>
-
-	  
-	  :root {
-  --bg: #fff;
-  --text: #222;
-  --card-bg: #fff;
-  --muted: #666;
-  --footer: #777;
-  --link: #1a73e8;
-  --shadow: rgba(0,0,0,.08);
-  --cover-opacity: 0.6;
-}
-[data-theme="dark"] {
-  --bg: #121212;
-  --text: #e8e8e8;
-  --card-bg: #1e1e1e;
-  --muted: #aaa;
-  --footer: #999;
-  --link: #8ab4f8;
-  --shadow: rgba(0,0,0,.6);
-  --cover-opacity: 0.35;
-}
-
-	  
     * { box-sizing: border-box; }
     
     body { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 13px; line-height: 1.5; color: #222; background: #fff; margin: 0; }
@@ -43,20 +19,7 @@
   .container { max-width: 1100px; margin: 0 auto; padding: 1px 8px; } 
 /* .container { padding-top: 0; } */
 /* .container .card:first-child { margin-top: 0; } */
-	  
-body { background: var(--bg); color: var(--text); }
-a { color: var(--link); }
-.hero { background: var(--bg); }
-.about, .about h1, .about h2, .about p, .name { color: var(--text); }
-.name-org { color: var(--muted); }
-.links a { color: var(--link); }
-.card { background: var(--card-bg); box-shadow: 0 1px 4px var(--shadow); }
-.pub img { background: var(--card-bg); }
-.pub .meta { color: var(--muted); }
-footer { color: var(--footer); }
-.bottom-quote { color: var(--muted); }
-.cover-footer { opacity: var(--cover-opacity); }
-	  
+
 .hero {
   background: #fff;
   width: 100%;
@@ -158,37 +121,12 @@ footer { color: var(--footer); }
   .pub { flex-direction: column; align-items: center; gap: 12px; }
   .pub img { width: 100%; max-width: 260px; height: auto; }
 }
-	  #theme-toggle {
-  position: fixed;
-  top: 12px;
-  right: 12px;
-  z-index: 10;
-  border: none;
-  border-radius: 50%;
-  width: 40px;
-  height: 40px;
-  font-size: 1.2rem;
-  cursor: pointer;
-  background: var(--card-bg);
-  box-shadow: 0 1px 6px var(--shadow);
-}
 
   </style>
-	
-<script>
-  (function () {
-    var saved = localStorage.getItem("theme");
-    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    var theme = saved || (prefersDark ? "dark" : "light");
-    document.documentElement.setAttribute("data-theme", theme);
-  })();
-</script>
-	
 </head>
 <body>
 
-<button id="theme-toggle" aria-label="Toggle dark theme">🌙</button>
-	
+
 <section class="hero">
   <div class="hero-inner">
     <div class="about">
@@ -501,19 +439,6 @@ footer { color: var(--footer); }
   }
 </style>
 
-<script>
-  var btn = document.getElementById("theme-toggle");
-  function setIcon() {
-    btn.textContent = document.documentElement.getAttribute("data-theme") === "dark" ? "☀️" : "🌙";
-  }
-  setIcon();
-  btn.addEventListener("click", function () {
-    var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem("theme", next);
-    setIcon();
-  });
-</script>
-	
+
 </body>
 </html>
