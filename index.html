@@ -20,75 +20,55 @@
 /* .container { padding-top: 0; } */
 /* .container .card:first-child { margin-top: 0; } */
 
-.hero {
-  position: relative;
+	  .hero {
   background: #fff;
   width: 100%;
-  padding: 175px 0 0; /* top space about height change first px value*/
-  overflow: hidden;
-}
-
-.hero > * {
-  position: relative;
-  z-index: 1;
-}
-.hero::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 175px; /*For changing the height of cover image*/
-  background: url("images/cover2.jpg") center / contain no-repeat;
-  opacity: 0.4;
-  z-index: 0;
+  padding: 24px 0 0;
 }
 .hero-inner {
-  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 32px;
   max-width: 800px;
   width: 90%;
   margin: 0 auto;
 }
-
 .about {
-  background: transparent;
-  border: none;
+  flex: 1;
   text-align: left;
   color: #222;
-  padding: 42px 240px 42px 40px;
-  margin-top: 0px;
+  padding: 20px 0;
 }
-.about h1 { margin: 0 0 8px; font-size: 1.8rem; color: #222; }
+.about h1, .about h2 { margin: 0 0 8px; color: #222; }
 .about p { margin: 16px 0 14px; color: #222; }
-.about .links { text-align: center; margin-top: 16px; color: #000;}
-.about .links i { font-size: 1.1em; margin-right: 4px; }
-.about .links a { margin: 0 0; font-weight: bold; color: #1a73e8; }
 
-.about .links {
+.side {
+  flex-shrink: 0;
   display: flex;
-  justify-content: center;
-  gap: 22px;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
 }
-.about .links a {
-  margin: 0;
-}
-.about .links i {
-  font-size: 1.2rem;
-}
-.about .links a:nth-child(1) i { color: #0a66c2; }
-.about .links a:nth-child(2) i { color: #0a66c2; }
-.about .links a:nth-child(3) i { color: #0a66c2; }
-	  
 .profile {
-  position: absolute;
-  top: 70px;
-  right: 0;
   width: 190px;
   height: 190px;
   border-radius: 50%;
   object-fit: cover;
   box-shadow: 0 0 0 3px rgba(226, 232, 240, 0.5), 0 8px 20px rgba(0, 0, 0, 0.2);
 }
+.links { display: flex; justify-content: center; gap: 22px; }
+.links a { font-weight: bold; color: #1a73e8; }
+.links i { font-size: 2rem; }
+
+.cover-footer {
+  width: 100%;
+  height: 195px;
+  margin-top: 28px;
+  background: url("images/cover2.jpg") center / contain no-repeat;
+  opacity: 0.6;
+}
+
+
     
     .card {background: #fff; border-radius: 12px; padding: 22px 28px; margin-top: 20px;box-shadow: 0 1px 4px rgba(0,0,0,.08);}
 
@@ -116,29 +96,14 @@
 
 
 
-
-@media (max-width: 768px) {
-  .hero { padding: 160px 0 24px; }
-  .hero::before { height: 140px; }
-  .hero-inner { width: 90%; }
-  .about {
-    margin-top: 12px;
-    padding: 16px 20px;
-    text-align: center;
-  }
-  .profile {
-    position: static;
-    display: block;
-    margin: 20px auto 0;
-    width: 150px;
-    height: 150px;
-  }
+  @media (max-width: 768px) {
+  .hero-inner { flex-direction: column; gap: 16px; }
+  .about { text-align: center; padding: 12px 0; }
+  .profile { width: 150px; height: 150px; }
+  .cover-footer { height: 140px; }
   .card { padding: 18px 16px; }
   .pub { flex-direction: column; align-items: center; gap: 12px; }
   .pub img { width: 100%; max-width: 260px; height: auto; }
-  .pub img.bg-black {background: #000;}
-	.about .links { gap: 26px; }
-.about .links i { font-size: 1.0rem; }
 }
 
   </style>
@@ -147,21 +112,20 @@
 
 
 <section class="hero">
-	<div class="hero-inner">
-    	<div class="about">
-        	<h2><span style="font-family: 'Courier New', Courier, monospace;">About Me</span></h2>
-        	<p>
-      		<span style="font-family: 'Courier New', Courier, monospace;">Hi, I'm <b>Sunita Arya</b> working as a Scientist/Engineer-'SE' at <b><a href="https://www.isro.gov.in/" style="color: #1a73e8;">Indian Space Research Organisation (ISRO)</a></b>, India, working at the intersection of Computer Vision, Satellite Image Processing and Earth Observation focusing on development of operational pipelines and Geospatial AI applications. Prior to this, I completed my Master's in Computer Science at <b><a href="https://www.jnu.ac.in/" style="color: #1a73e8;">Jawaharlal Nehru University (JNU)</a></b>, New Delhi, India.</span>
-        	</p>
-
-<div class="links">
-  <a href="mailto:sunitaarya3393@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-  <a href="https://scholar.google.com/citations?user=O3LvFmgAAAAJ&hl=en" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-  <a href="https://www.linkedin.com/in/sunita-arya-a94abbb8/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-</div>
-		</div>
+  <div class="hero-inner">
+    <div class="about">
+      <h2><span style="font-family: 'Courier New', Courier, monospace;">About Me</span></h2>
+      <p>...your About text...</p>
+    </div>
+    <div class="side">
       <img class="profile" src="images/profile.jpg" alt="Photo of Sunita Arya">
-	</div>
+      <div class="links">
+        <a href="mailto:sunitaarya3393@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://scholar.google.com/citations?user=O3LvFmgAAAAJ&hl=en" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+        <a href="https://www.linkedin.com/in/sunita-arya-a94abbb8/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
 </section>
 
 <div class="container">
