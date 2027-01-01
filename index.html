@@ -50,11 +50,19 @@
   gap: 16px;
 }
 .profile {
+  margin-top: 30px;
   width: 190px;
   height: 190px;
   border-radius: 50%;
   object-fit: cover;
   box-shadow: 0 0 0 3px rgba(226, 232, 240, 0.5), 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.name {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #222;
+  text-align: center;
 }
 .links { display: flex; justify-content: center; gap: 22px; }
 .links a { font-weight: bold; color: #1a73e8; }
@@ -115,10 +123,8 @@
         	</p>
     </div>
     <div class="side">
-      <img class="profile" src="images/profile.jpg" alt="Photo of Sunita Arya">
-		
-		<h3> <span style="font-family: 'Courier New', Courier, monospace;"><b>Sunita Arya</b></span></h3> 
-		
+      <img class="profile" src="images/profile.jpg" alt="Photo of Sunita Arya">		
+		<div class="name"><b>Sunita Arya</b></div> 		
       <div class="links">
         <a href="mailto:sunitaarya3393@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
         <a href="https://scholar.google.com/citations?user=O3LvFmgAAAAJ&hl=en" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
